@@ -98,6 +98,38 @@ main {
   margin: 0 auto;
 }
 
+/* --- Digital Garden historical inscription --- */
+.garden-history {
+  max-width: 760px;
+  margin: 0 auto 2rem;
+  padding: 1rem 1.25rem;
+  border-left: 3px solid var(--accent);
+  border-radius: 0 4px 4px 0;
+  background: var(--code-bg);
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+#garden-history-title {
+  font-family: var(--font-ui);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 0.6rem;
+}
+
+.garden-history p {
+  margin: 0 0 0.65rem;
+}
+
+.garden-history a {
+  font-family: var(--font-ui);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
 /* --- Footer --- */
 .site-footer {
   display: flex;
