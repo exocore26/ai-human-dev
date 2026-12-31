@@ -13,10 +13,7 @@ I did a BSc in Computing. By the end of second year I had top marks in
 assembly, C++, object-oriented analysis and design, Pascal, and Java. I
 was on a first-class trajectory.
 
-Then a family tragedy chain hit — my sister died, my stepmum was arrested
-and we lost the council home as a result. We, as in the family, became
-homeless, then in private rented accommodation I was  forced to work
-menial jobs with my father just to keep the rent paid. I dropped out of
+Then a family tragedy chain hit. I dropped out of university whilst in my
 third year. Deferred for a year. Came back part-time, interrupted. What
 should have been three years took seven and a half, and ended with a 2.2.
 
